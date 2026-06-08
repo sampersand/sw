@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-SW_VERSION = '0.3.0'
+SW_VERSION = '0.3.1'
 
 # Have a global variable that's just the filename, not its path. (This is useful in error messages,
 # usages, and in `ps` outputs as it's much smaller)
