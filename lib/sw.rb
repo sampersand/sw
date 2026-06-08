@@ -14,9 +14,10 @@ def warn!(message, **kw)
   warn("#$program_name: #{message}", **kw)
 end
 
-def x!(cmd)
+def x!(cmd, chomp: true)
   puts "running: #{cmd}" if $VERBOSE
   result = Kernel.`(cmd) #`
+  result.chomp! if chomp
 
   if $?.success?
     result
