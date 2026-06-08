@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require_relative "sw/version"
+SW_VERSION = '0.2.1'
 
 # Have a global variable that's just the filename, not its path. (This is useful in error messages,
 # usages, and in `ps` outputs as it's much smaller)

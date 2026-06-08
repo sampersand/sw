@@ -2,7 +2,7 @@
 
 Gem::Specification.new do |spec|
   spec.name = 'sw'
-  spec.version = '0.2.0'
+  spec.version = File.read('lib/sw.rb')[/SW_VERSION = (['"])(.*?)\1/, 2]
   spec.authors = ['SamW']
   spec.email = ['mail@sampersand.me']
 
